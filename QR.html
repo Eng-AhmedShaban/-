@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>باركود منصة تمريضك</title>
+    <style>
+        body {
+            background-color: #121212;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            margin: 0;
+            padding: 0;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+        }
+        .qr-card {
+            background: linear-gradient(135deg, #0b3c32, #04201a);
+            border: 2px solid #145a4d;
+            border-radius: 22px;
+            padding: 35px 25px;
+            text-align: center;
+            width: 100%;
+            max-width: 340px;
+            box-shadow: 0 15px 35px rgba(0,0,0,0.6);
+            box-sizing: border-box;
+        }
+        .brand-title {
+            color: #ffffff;
+            font-size: 22px;
+            font-weight: bold;
+            letter-spacing: 1px;
+            margin: 0;
+        }
+        .brand-sub {
+            color: #a7f3d0;
+            font-size: 12px;
+            margin-top: 5px;
+            margin-bottom: 22px;
+        }
+        .qr-frame {
+            background: #ffffff;
+            padding: 12px;
+            border-radius: 14px;
+            display: inline-block;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.3);
+            position: relative;
+        }
+        .qr-frame img {
+            width: 170px;
+            height: 170px;
+            display: block;
+        }
+        .scan-text {
+            color: #fde047;
+            font-size: 13px;
+            font-weight: bold;
+            margin-top: 18px;
+            line-height: 1.5;
+        }
+        .website-link {
+            color: #99f6e4;
+            font-size: 11px;
+            margin-top: 6px;
+            direction: ltr;
+        }
+        .btn-goto {
+            background: #26a69a;
+            color: white;
+            border: none;
+            padding: 10px 20px;
+            border-radius: 10px;
+            margin-top: 20px;
+            font-size: 13px;
+            font-weight: bold;
+            cursor: pointer;
+            width: 100%;
+            text-decoration: none;
+            display: inline-block;
+            box-shadow: 0 4px 10px rgba(38,166,154,0.4);
+            transition: background 0.3s;
+            box-sizing: border-box;
+        }
+        .btn-goto:hover {
+            background: #00796b;
+        }
+    </style>
+    <style>
+        /* الخلفية الطبية - لو عاوز صورة من عندك حط رابطها مكان الأسطر دي */
+        body, .splash-screen { background-image: url("data:image/svg+xml;base64,PHN2ZyB4bWxucz0naHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmcnIHdpZHRoPSczMjAnIGhlaWdodD0nMzIwJyBmaWxsPSdub25lJyBzdHJva2U9JyM3ZmY1ZGYnIHN0cm9rZS13aWR0aD0nMycgc3Ryb2tlLWxpbmVjYXA9J3JvdW5kJyBzdHJva2UtbGluZWpvaW49J3JvdW5kJyBvcGFjaXR5PScuMTcnPgo8cGF0aCB0cmFuc2Zvcm09J3RyYW5zbGF0ZSg1MCA1NSknIGQ9J00tOS0yNGgxOHYxNWgxNXYxOEg5djE1SC05VjloLTE1Vi05aDE1eicvPgo8cGF0aCB0cmFuc2Zvcm09J3RyYW5zbGF0ZSgyMzAgNDUpJyBkPSdNMCA0NUMtNDAgMTgtNDItMTAtMjItMTYtMTAtMTktMi0xMCAwLTQgMi0xMCAxMC0xOSAyMi0xNiA0Mi0xMCA0MCAxOCAwIDQ1eicvPgo8cGF0aCBkPSdNMCAxNjVoODVsMTItMTggMTQgNDQgMTgtNzggMTggNzAgMTEtMThoMTYyJy8+CjxwYXRoIHRyYW5zZm9ybT0ndHJhbnNsYXRlKDQ1IDIyNSknIGQ9J00wIDB2MjhhMjQgMjQgMCAwIDAgNDggMFYwTTI0IDUydjhhMjYgMjYgMCAwIDAgNTIgMFY0MicvPjxjaXJjbGUgY3g9JzEyMScgY3k9JzI1NScgcj0nMTEnLz4KPGcgdHJhbnNmb3JtPSd0cmFuc2xhdGUoMjQ1IDI2MCkgcm90YXRlKC00MCknPjxyZWN0IHg9Jy0zNScgeT0nLTE0JyB3aWR0aD0nNzAnIGhlaWdodD0nMjgnIHJ4PScxNCcvPjxwYXRoIGQ9J00wLTE0djI4Jy8+PC9nPjwvc3ZnPg=="), radial-gradient(circle at 20% 10%, #0f8f7e, transparent 55%), radial-gradient(circle at 85% 90%, #0b5c8a, transparent 55%), linear-gradient(135deg, #04342c, #021a24) !important; background-size: 320px, auto, auto, auto !important; }
+    </style>
+</head>
+<body>
+
+    <div class="qr-card">
+        <h1 class="brand-title">TAMREEDAK</h1>
+        <div class="brand-sub">منصة الرعاية الصحية المنزلية</div>
+        
+        <div class="qr-frame">
+            <!-- الباركود الموجه للواتساب أو صفحة الحجز -->
+            <img src="data:image/png;base64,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" alt="QR Code">
+        </div>
+
+        <div class="scan-text">
+            امسح الكود<br>واحجز خدمتك الطبية فوراً
+        </div>
+        <div class="website-link">www.tamreedak-eg.com</div>
+
+       
+    </div>
+
+</body>
+</html>
